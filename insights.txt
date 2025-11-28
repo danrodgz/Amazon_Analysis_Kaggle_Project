@@ -1,0 +1,40 @@
+--- Ingresos por Mes ---
+Month
+2022-03      101683.85
+2022-04    28838708.32
+2022-05    26226476.75
+2022-06    23425809.38
+Freq: M
+
+--- Top 10 Productos ---
+SKU
+J0230-SKD-M        527699.20
+JNE3797-KR-L       524581.77
+J0230-SKD-S        479937.14
+JNE3797-KR-M       454290.16
+JNE3797-KR-S       407302.57
+JNE3797-KR-XL      332155.24
+J0230-SKD-L        305616.95
+JNE3797-KR-XS      303616.70
+SET268-KR-NP-XL    284058.96
+JNE3797-KR-XXXL    276375.80
+
+--- Top 10 Ingresos por Categoría ---
+Category
+Set              39204124.03
+kurta            21299546.70
+Western Dress    11216072.69
+Top               5347792.30
+Ethnic Dress       791217.66
+Blouse             458408.18
+Bottom             150667.98
+Saree              123933.76
+Dupatta               915.00
+
+--- Ticket Promedio ---
+652.88
+
+--- Distribución B2B (Ingresos) ---
+B2B
+False    78001457.51
+True       591220.79
